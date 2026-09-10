@@ -3,6 +3,13 @@
   padding: 0;
 }
 
+.profile-photo {
+  width: 256px;
+  height: 256px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
 .project-list li {
   margin-bottom: 10px;
   padding-left: 30px;
