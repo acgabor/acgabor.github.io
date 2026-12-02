@@ -1,0 +1,190 @@
+/* Business card: 90x50 mm trim, 3 mm bleed on every side (sheet 96x56 mm). Positions below are measured from the trim edge. */
+
+@page {
+  size: 96mm 56mm;
+  margin: 0;
+}
+
+:root {
+  --bleed: 3mm;
+}
+
+body {
+  margin: 0;
+}
+
+.sheet {
+  position: relative;
+  width: 96mm;
+  height: 56mm;
+  overflow: hidden;
+  background: var(--pm-cream);
+  break-after: page;
+}
+
+.sheet:last-child {
+  break-after: auto;
+}
+
+.stripe {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: calc(var(--bleed) + 2.8mm);
+}
+
+.side-mentor .stripe {
+  background: var(--pm-evergreen);
+}
+
+.side-dev .stripe {
+  background: var(--pm-cta);
+}
+
+.content {
+  position: absolute;
+  left: calc(var(--bleed) + 8mm);
+  right: calc(var(--bleed) + 5.2mm);
+  top: calc(var(--bleed) + 4.4mm);
+  bottom: calc(var(--bleed) + 4.4mm);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.label {
+  font-size: 6.5pt;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--pm-cta);
+}
+
+.name {
+  margin: 0.6mm 0 0;
+  font-size: 15pt;
+  line-height: 1.15;
+  color: var(--pm-evergreen);
+}
+
+.contact {
+  font-size: 7pt;
+  line-height: 1.6;
+  text-align: right;
+}
+
+.tiles-title {
+  margin: 0 0 1.2mm 0.4mm;
+  font-family: 'Lora', Georgia, serif;
+  font-weight: 600;
+  font-size: 8.5pt;
+  color: var(--pm-evergreen);
+}
+
+.tiles {
+  display: flex;
+  gap: 2.4mm;
+}
+
+.tile {
+  flex: 1 1 0;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 2mm;
+  background: var(--pm-beige);
+  border-radius: 1.2mm;
+}
+
+.tile-wide {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-left: 3mm;
+}
+
+.tile-copy p {
+  margin: 0;
+}
+
+.tagline {
+  font-family: 'Lora', Georgia, serif;
+  font-weight: 600;
+  font-size: 9.5pt;
+  line-height: 1.3;
+  color: var(--pm-evergreen);
+}
+
+.hint,
+.store {
+  font-size: 6.5pt;
+  color: var(--pm-moss-deep);
+}
+
+.hint {
+  margin-top: 1mm;
+}
+
+.qr {
+  flex: none;
+  box-sizing: border-box;
+  width: 14.4mm;
+  height: 14.4mm;
+  padding: 1.2mm;
+  background: #fff;
+  border-radius: 0.8mm;
+}
+
+.qr-large {
+  width: 16.8mm;
+  height: 16.8mm;
+}
+
+.qr img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.game-name {
+  font-family: 'Lora', Georgia, serif;
+  font-weight: 600;
+  font-size: 12pt;
+  line-height: 1.1;
+  color: var(--pm-evergreen);
+}
+
+.game-row {
+  display: flex;
+  align-items: center;
+  gap: 2mm;
+  margin-top: 1mm;
+}
+
+@media screen {
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding: 12px 0;
+    background: #d9d9d4;
+  }
+
+  .sheet {
+    zoom: 3;
+    box-shadow: 0 0 4px rgba(0, 0, 0, 0.35);
+  }
+}
+
+@media print {
+  body {
+    background: none;
+  }
+}
