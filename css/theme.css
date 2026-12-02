@@ -1,0 +1,216 @@
+/* Shared theme: self-hosted fonts, palette tokens, and overrides of the Freelancer/Bootstrap colours. */
+
+/* Lora 600 */
+@font-face {
+  font-family: 'Lora';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url(../fonts/lora-latin-ext-600-normal.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Lora';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url(../fonts/lora-latin-600-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+/* Nunito Sans 400 */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(../fonts/nunito-sans-latin-ext-400-normal.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(../fonts/nunito-sans-latin-400-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+/* Nunito Sans 600 */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url(../fonts/nunito-sans-latin-ext-600-normal.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url(../fonts/nunito-sans-latin-600-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+/* Nunito Sans 700 */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url(../fonts/nunito-sans-latin-ext-700-normal.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url(../fonts/nunito-sans-latin-700-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+:root {
+  --pm-evergreen: #1F4D3A;
+  --pm-evergreen-deep: #173B2C;
+  --pm-evergreen-darkest: #122D22;
+  --pm-moss: #687963;
+  --pm-moss-deep: #55654F;
+  --pm-sage: #A8B498;
+  --pm-cream: #F8F6F0;
+  --pm-beige: #EAE9DF;
+  --pm-ink: #4C5149;
+  --pm-cta: #A85A35;
+  --pm-cta-hover: #8F4A2A;
+}
+
+body {
+  font-family: 'Nunito Sans', system-ui, sans-serif;
+  background: var(--pm-cream);
+  color: var(--pm-ink);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Lora', Georgia, serif;
+  font-weight: 600;
+}
+
+/* ---- Overrides of the Freelancer/Bootstrap colours (programming page) ---- */
+
+a {
+  color: var(--pm-cta-hover);
+}
+
+a:focus, a:hover, a:active {
+  color: var(--pm-cta);
+}
+
+.bg-primary {
+  background-color: var(--pm-evergreen) !important;
+}
+
+/* Visible separation between page sections */
+section + section {
+  border-top: 4px solid var(--pm-sage);
+}
+
+#support {
+  background-color: var(--pm-beige);
+}
+
+.bg-secondary,
+.footer {
+  background-color: var(--pm-evergreen-deep) !important;
+}
+
+.copyright {
+  background-color: var(--pm-evergreen-darkest);
+}
+
+.text-primary,
+.text-secondary {
+  color: var(--pm-evergreen) !important;
+}
+
+.btn-primary {
+  background-color: var(--pm-cta);
+  border-color: var(--pm-cta);
+  border-radius: 2rem;
+}
+
+.btn-primary:hover, .btn-primary:focus, .btn-primary:active {
+  background-color: var(--pm-cta-hover);
+  border-color: var(--pm-cta-hover);
+  color: #fff;
+}
+
+.btn-secondary {
+  background-color: var(--pm-evergreen-deep);
+  border-color: var(--pm-evergreen-deep);
+}
+
+.btn-secondary:hover, .btn-secondary:focus, .btn-secondary:active {
+  background-color: var(--pm-evergreen-darkest);
+  border-color: var(--pm-evergreen-darkest);
+  color: #fff;
+}
+
+hr.star-light {
+  border-color: var(--pm-cream);
+}
+
+hr.star-light:after {
+  color: var(--pm-cream);
+  background-color: var(--pm-evergreen);
+}
+
+hr.star-dark {
+  border-color: var(--pm-evergreen);
+}
+
+hr.star-dark:after {
+  color: var(--pm-evergreen);
+  background-color: var(--pm-cream);
+}
+
+.portfolio-modal hr.star-dark:after {
+  background-color: #fff;
+}
+
+#mainNav .navbar-nav li.nav-item a.nav-link:hover,
+#mainNav .navbar-nav li.nav-item a.nav-link.active {
+  color: var(--pm-sage);
+}
+
+@media (min-width: 992px) {
+  #mainNav .navbar-nav > li.nav-item > a.nav-link.active,
+  #mainNav .navbar-nav > li.nav-item > a.nav-link.active:active,
+  #mainNav .navbar-nav > li.nav-item > a.nav-link.active:focus,
+  #mainNav .navbar-nav > li.nav-item > a.nav-link.active:hover {
+    color: #fff;
+    background: var(--pm-moss-deep);
+  }
+}
+
+#mainNav .navbar-nav li.nav-item a.nav-link:active,
+#mainNav .navbar-nav li.nav-item a.nav-link:focus {
+  color: #fff;
+}
+
+.portfolio .portfolio-item .portfolio-item-caption {
+  background-color: rgba(31, 77, 58, 0.9);
+}
+
+.floating-label-form-group-with-focus label {
+  color: var(--pm-evergreen);
+}
+
+header.masthead h2 {
+  font-family: 'Nunito Sans', system-ui, sans-serif;
+}
+
+#mainNav {
+  font-family: 'Nunito Sans', system-ui, sans-serif;
+}

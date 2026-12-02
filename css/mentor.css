@@ -189,6 +189,12 @@ body.mentor {
   font-size: 1.1rem;
 }
 
+.section-note {
+  margin: 0.5rem 0 0;
+  text-align: center;
+  font-size: 0.85rem;
+}
+
 .topic {
   background: #fff;
   border: 1px solid var(--pm-beige);

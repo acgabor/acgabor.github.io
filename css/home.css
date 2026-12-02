@@ -1,0 +1,162 @@
+html[lang="en"] [data-lang="hu"],
+html[lang="hu"] [data-lang="en"],
+html[lang="en"] .hu-only {
+  display: none !important;
+}
+
+body.home {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.langs {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.langs[hidden] {
+  display: none;
+}
+
+.langs button {
+  border: 2px solid transparent;
+  border-radius: 0.4rem;
+  background: none;
+  padding: 0.25rem;
+  line-height: 0;
+  opacity: 0.6;
+  cursor: pointer;
+}
+
+.langs button[aria-pressed="true"] {
+  border-color: var(--pm-moss);
+  opacity: 1;
+}
+
+.langs img {
+  width: 30px;
+  height: auto;
+  border-radius: 2px;
+}
+
+.home .photo {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid var(--pm-sage);
+  margin-bottom: 1.2rem;
+}
+
+.home h1 {
+  font-size: 2.4rem;
+  color: var(--pm-evergreen);
+  margin: 0;
+}
+
+.home .handle {
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 0.15rem;
+  color: var(--pm-moss-deep);
+  margin: 0.4rem 0 1.2rem;
+}
+
+.home .welcome {
+  font-size: 1.2rem;
+  max-width: 32rem;
+  margin-bottom: 2rem;
+}
+
+.doors {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  width: 100%;
+  max-width: 42rem;
+}
+
+.door {
+  flex: 1 1 15rem;
+  max-width: 20rem;
+  border-radius: 1rem;
+  padding: 1.6rem 1.2rem;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.door:hover,
+.door:focus {
+  text-decoration: none;
+}
+
+.door h2 {
+  font-size: 1.3rem;
+  margin: 0 0 0.4rem;
+}
+
+.door p {
+  font-size: 0.95rem;
+  margin: 0 0 1rem;
+}
+
+.door .go {
+  display: inline-block;
+  padding: 0.5rem 1.3rem;
+  border-radius: 2rem;
+  font-weight: 700;
+}
+
+.door-programming {
+  background: var(--pm-evergreen);
+  color: var(--pm-cream);
+}
+
+.door-programming h2 {
+  color: var(--pm-cream);
+}
+
+.door-programming .go {
+  background: var(--pm-cream);
+  color: var(--pm-evergreen);
+}
+
+.door-programming:hover,
+.door-programming:focus {
+  background: var(--pm-evergreen-deep);
+  color: var(--pm-cream);
+}
+
+.door-mentor {
+  background: #fff;
+  color: var(--pm-ink);
+  border: 2px solid var(--pm-cta);
+}
+
+.door-mentor .go {
+  background: var(--pm-cta);
+  color: #fff;
+}
+
+.door-mentor:hover,
+.door-mentor:focus {
+  background: var(--pm-beige);
+  color: var(--pm-ink);
+}
+
+@media (max-width: 575px) {
+  .home h1 {
+    font-size: 2rem;
+  }
+}
