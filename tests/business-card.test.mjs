@@ -69,3 +69,11 @@ test('QR files: three distinct SVGs exist', () => {
   for (const s of svgs) assert.ok(s.includes('<svg'), 'not an svg');
   assert.equal(new Set(svgs).size, 3);
 });
+
+test('QR files: modules are filled shapes, not strokes (stroked QR paths print blank in the PDF)', () => {
+  for (const n of ['mentor', 'ulti', 'steppable']) {
+    const svg = readPage('business-card/qr/' + n + '.svg');
+    assert.ok(!/\bstroke=/.test(svg), n + ' still uses stroke');
+    assert.ok(/<path fill="#173B2C" d="M/.test(svg), n + ' has no filled dark path');
+  }
+});

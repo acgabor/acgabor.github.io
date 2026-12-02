@@ -19,11 +19,11 @@ body {
   height: 56mm;
   overflow: hidden;
   background: var(--pm-cream);
-  break-after: page;
+  border: 0;
 }
 
-.sheet:last-child {
-  break-after: auto;
+.sheet + .sheet {
+  break-before: page;
 }
 
 .stripe {
