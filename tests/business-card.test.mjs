@@ -64,6 +64,20 @@ test('card css: print page is 96mm x 56mm without margin', () => {
   assert.match(css, /@page\s*\{[^}]*margin:\s*0/);
 });
 
+test('card page: game names are rotated and carry no "Google Play" label next to the QR', () => {
+  const html = readPage(CARD);
+  const css = readPage('business-card/card.css');
+  assert.ok(!/class="store"/.test(html), 'Google Play label still in the tiles');
+  assert.match(css, /\.game-name\s*\{[^}]*writing-mode:\s*vertical-rl/);
+});
+
+test('card css: every QR box is at least 20mm so the printed modules stay scannable', () => {
+  const css = readPage('business-card/card.css');
+  const widths = [...css.matchAll(/\.qr(?:-large)?\s*\{[^}]*?\bwidth:\s*([\d.]+)mm/g)].map((m) => Number(m[1]));
+  assert.ok(widths.length >= 1);
+  for (const w of widths) assert.ok(w >= 20, 'QR box is ' + w + 'mm');
+});
+
 test('QR files: three distinct SVGs exist', () => {
   const svgs = ['mentor', 'ulti', 'steppable'].map((n) => readPage('business-card/qr/' + n + '.svg'));
   for (const s of svgs) assert.ok(s.includes('<svg'), 'not an svg');
